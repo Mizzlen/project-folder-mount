@@ -1,0 +1,9 @@
+{
+  "id": "project-folder-mount",
+  "name": "Project Folder Mount",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Mount external project directories into the current vault and manage them from the native file explorer.",
+  "author": "TREE",
+  "isDesktopOnly": true
+}

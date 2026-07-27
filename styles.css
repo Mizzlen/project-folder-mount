@@ -1,0 +1,8 @@
+.project-mount-description {
+  color: var(--text-muted);
+  margin-top: 0;
+}
+
+.project-folder-mount-settings .setting-item-description {
+  overflow-wrap: anywhere;
+}

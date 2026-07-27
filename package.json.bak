@@ -1,0 +1,14 @@
+{
+  "name": "project-folder-mount",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mount external project directories in the native Obsidian file explorer.",
+  "license": "MIT",
+  "author": "TREE",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
